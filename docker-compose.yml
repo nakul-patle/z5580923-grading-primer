@@ -24,16 +24,12 @@ services:
       - "5000:5000"
     depends_on:
       - db
-    # TODO: you will need to add to this
-
   frontend:
     build: ./frontend
     ports:
       - "8080:80"
     depends_on:
       - backend
-    # TODO: you will need to add to this
-
   automark:
     build: ./automark
     depends_on:
